@@ -1,0 +1,5 @@
+{
+  "name": "OpenRouter Research Interaction Dashboard",
+  "description": "A research tool to simulate and analyze autonomous conversations between multiple anonymous AI models using OpenRouter.",
+  "requestFramePermissions": []
+}
